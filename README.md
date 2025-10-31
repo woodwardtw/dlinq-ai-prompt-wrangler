@@ -1,26 +1,23 @@
 # DLINQ AI Prompt Wrangler
 
-A small WordPress plugin skeleton to manage AI prompts for the DLINQ project.
+A small WordPress plugin to manage AI prompts.
 
 ## What this provides
 
-- Plugin header and activation/deactivation hooks
-- Admin class that registers a top-level "DLINQ" menu with a basic settings page
-- Enqueued admin CSS/JS assets (placeholders)
+- Custom post type called "prompt"
+- ACF options to open pre-filled prompts in Gemini, ChatGPT, and Claude
+- Copy button to copy the AI prompt text directly to the clipboard
 
 ## Installation
 
 1. Upload the `dlinq-ai-prompt-wrangler` folder to your site's `wp-content/plugins/` directory.
-2. Activate the plugin from the WordPress admin Plugins screen.
-3. Visit the new "DLINQ" menu in the admin to see the basic UI.
+2. Install and activate the Advanced Custom Fields or ACF Pro plugin
+3. Activate the plugin from the WordPress admin Plugins screen.
 
 ## Next steps (suggested)
 
-- Implement settings with the WordPress Settings API
-- Add prompt templates storage (custom post type or custom table)
-- Wire up AJAX endpoints for dynamic prompt operations
-- Add unit/integration tests and a build/lint workflow
+- Eh, we'll see what we need.
 
 ## Notes
 
-This is intentionally minimal. Feel free to request additional features (shortcodes, REST API endpoints, CPTs, etc.) and I'll add them.
+This is intentionally minimal. Feel free to request additional features and it's possible I'll add them.

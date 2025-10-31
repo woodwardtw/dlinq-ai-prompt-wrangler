@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: DLINQ AI Prompt Wrangler
- * Plugin URI:  
+ * Plugin URI:  https://github.com/woodwardtw/dlinq-ai-prompt-wrangler
  * Description: Tools to share and organize AI prompts
  * Version:     0.1.0
  * Author:      Tom Woodward
